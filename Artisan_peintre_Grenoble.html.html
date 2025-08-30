@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assous Ali - Artisan Peintre Intérieur | Grenoble-Echirolles</title>
+    <meta name="description" content="Artisan peintre spécialisé en peinture intérieure sur Grenoble et Echirolles. Travaux soignés et professionnels.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    sans: ['Montserrat', 'sans-serif'],
+                },
+                extend: {
+                    colors: {
+                        primary: "#2c3e50",
+                        secondary: "#e74c3c",
+                        accent: "#f39c12"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://picsum.photos/1600/900?random=1');
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-primary">Assous Ali</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#services" class="text-gray-700 hover:text-secondary transition">Services</a>
+                <a href="#contact" class="text-gray-700 hover:text-secondary transition">Contact</a>
+            </div>
+            <button class="md:hidden text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg bg-cover bg-center text-white py-20 md:py-32">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Artisan Peintre Intérieur</h1>
+                <p class="text-xl md:text-2xl mb-8">Travaux de peinture soignés sur Grenoble et Echirolles</p>
+                <a href="#contact" class="bg-secondary hover:bg-red-600 text-white font-bold py-3 px-8 rounded-full transition inline-block">Contactez-moi</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-primary mb-12">Mes Services</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <div class="text-secondary text-4xl mb-4">
+                            <i class="fas fa-paint-roller"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Peinture intérieure</h3>
+                        <p class="text-gray-600">Application de peinture sur tous types de supports intérieurs avec finition impeccable.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <div class="text-secondary text-4xl mb-4">
+                            <i class="fas fa-brush"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Préparation des supports</h3>
+                        <p class="text-gray-600">Ponçage, rebouchage et préparation des murs et plafonds avant peinture.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <div class="text-secondary text-4xl mb-4">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Conseils en couleurs</h3>
+                        <p class="text-gray-600">Aide au choix des couleurs et des finitions adaptées à votre intérieur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-primary mb-12">Contact</h2>
+                <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-center mb-8">
+                        <div class="text-secondary text-5xl mb-4">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Appelez-moi directement</h3>
+                        <p class="text-xl">
+                            <a href="tel:0651352742" class="text-primary hover:text-secondary transition">06 51 35 27 42</a>
+                        </p>
+                        <p class="mt-4 text-gray-600">Zone d'intervention : Grenoble et Echirolles</p>
+                    </div>
+                    <div class="border-t pt-8">
+                        <h4 class="text-xl font-bold mb-4 text-center">Horaires d'appel</h4>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div>
+                                <p class="font-semibold">Lundi - Vendredi</p>
+                                <p>8h - 18h</p>
+                            </div>
+                            <div>
+                                <p class="font-semibold">Samedi</p>
+                                <p>9h - 12h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-primary text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; <span id="year"></span> Assous Ali - Artisan Peintre Intérieur</p>
+            <p class="mt-2 text-sm">Zone d'intervention : Grenoble et Echirolles</p>
+        </div>
+    </footer>
+
+    <script>
+        // Current year for footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
